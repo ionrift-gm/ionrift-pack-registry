@@ -58,10 +58,6 @@
         }
     },
     "modules": {
-        "ionrift-quartermaster": {
-            "latest": "1.9.5",
-            "description": "The GM's loot engine. Terrain-aware cache generation, scroll management, and campaign item planning."
-        },
         "ionrift-cursewright": {
             "distribution": "premium",
             "cloudInstall": false,
@@ -73,8 +69,8 @@
             "patreonUrl": "https://www.patreon.com/collection/2221410?view=expanded"
         },
         "ionrift-monstrous-feast": {
-            "latest": "1.1.2",
-            "releasedAt": "2026-10-25T00:00:00Z",
+            "latest": "1.1.3",
+            "releasedAt": "2026-11-25T10:38:35Z",
             "cloudInstall": false,
             "tier": "Free",
             "releaseStatus": "ga",
