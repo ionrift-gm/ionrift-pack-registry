@@ -1,6 +1,6 @@
 {
     "schemaVersion": 3,
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-11-29",
     "notices": [],
     "packs": {
         "respite-art-core": {
@@ -96,10 +96,10 @@
         "ionrift-voice": {
             "distribution": "premium",
             "cloudInstall": false,
-            "latest": "1.0.1",
+            "latest": "1.0.2",
             "tier": "Acolyte",
             "releaseStatus": "ga",
-            "releasedAt": "2026-11-16T11:52:38Z",
+            "releasedAt": "2026-11-29T13:08:02Z",
             "description": "Proximity voice chat with subterranean acoustics, physical wall occlusion, arcane telepathy bridges, and GM omnipresence.",
             "patreonUrl": "https://www.patreon.com/c/Ionrift"
         },
