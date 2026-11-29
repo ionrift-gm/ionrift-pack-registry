@@ -1,6 +1,6 @@
 {
     "schemaVersion": 3,
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-11-29",
     "notices": [],
     "packs": {
         "respite-art-core": {
@@ -104,11 +104,11 @@
             "patreonUrl": "https://www.patreon.com/c/Ionrift"
         },
         "ionrift-bloodshed": {
-            "latest": "0.2.0-ea.4",
-            "releasedAt": "2026-11-16T11:52:39Z",
+            "latest": "0.2.0-ea.5",
+            "releasedAt": "2026-11-29T14:04:27Z",
             "cloudInstall": false,
             "earlyAccess": {
-                "version": "0.2.0-ea.4",
+                "version": "0.2.0-ea.5",
                 "tier": "Acolyte",
                 "patreonUrl": "https://www.patreon.com/c/Ionrift"
             },
