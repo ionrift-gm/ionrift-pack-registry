@@ -100,15 +100,14 @@
             "patreonUrl": "https://www.patreon.com/c/Ionrift"
         },
         "ionrift-bloodshed": {
-            "latest": "0.2.0-ea.5",
-            "releasedAt": "2026-11-29T14:04:27Z",
+            "latest": "1.0.0",
+            "releasedAt": "2026-12-02T21:30:00Z",
             "cloudInstall": false,
-            "earlyAccess": {
-                "version": "0.2.0-ea.5",
-                "tier": "Acolyte",
-                "patreonUrl": "https://www.patreon.com/c/Ionrift"
-            },
-            "description": "Directional blood and fluid splatter for Foundry VTT. Ballistic droplet bursts and persistent floor decals reactive to attack angles, damage types, and creature biology. System-agnostic."
+            "tier": "Free",
+            "releaseStatus": "ga",
+            "githubUrl": "https://github.com/ionrift-gm/ionrift-bloodshed",
+            "manifest": "https://github.com/ionrift-gm/ionrift-bloodshed/releases/latest/download/module.json",
+            "description": "Directional blood spray, combat wounds, and persistent battle stains for Foundry VTT. Ballistic droplet bursts and floor decals reactive to attack angles, damage types, and creature biology. System-agnostic."
         },
         "ionrift-companion": {
             "latest": "0.1.2",
