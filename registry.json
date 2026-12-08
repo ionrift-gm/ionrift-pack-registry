@@ -1,6 +1,6 @@
 {
     "schemaVersion": 3,
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-08",
     "notices": [],
     "packs": {
         "respite-art-core": {
@@ -100,14 +100,14 @@
             "patreonUrl": "https://www.patreon.com/c/Ionrift"
         },
         "ionrift-bloodshed": {
-            "latest": "1.0.0",
-            "releasedAt": "2026-12-02T21:30:00Z",
+            "latest": "1.0.1",
+            "releasedAt": "2026-12-06T20:32:33Z",
             "cloudInstall": false,
             "tier": "Free",
             "releaseStatus": "ga",
             "githubUrl": "https://github.com/ionrift-gm/ionrift-bloodshed",
             "manifest": "https://github.com/ionrift-gm/ionrift-bloodshed/releases/latest/download/module.json",
-            "description": "Directional blood spray, combat wounds, and persistent battle stains for Foundry VTT. Ballistic droplet bursts and floor decals reactive to attack angles, damage types, and creature biology. System-agnostic."
+            "description": "Particle based blood sprays, floor marks, token combat wounds. Sprays based on damage types (Slashing, bludgeoning, piercing)"
         },
         "ionrift-companion": {
             "latest": "0.1.2",
