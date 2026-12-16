@@ -64,7 +64,8 @@
   "respite-core-art-overlay": [
     "1.0.0",
     "1.1.0",
-    "1.1.1"
+    "1.1.1",
+    "1.2.0"
   ],
   "respite-craft-professions-overlay": [
     "0.1.0",
@@ -73,6 +74,9 @@
   "respite-frost-stone-overlay": [
     "1.0.0",
     "1.1.0"
+  ],
+  "respite-gloom-spore-overlay": [
+    "1.0.0"
   ],
   "respite-wanderers-overlay": [
     "1.0.0",
