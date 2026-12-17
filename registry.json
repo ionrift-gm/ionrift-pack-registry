@@ -1,6 +1,6 @@
 {
     "schemaVersion": 3,
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-17",
     "notices": [],
     "packs": {
         "respite-art-core": {
@@ -119,7 +119,7 @@
         },
         "ionrift-luminance": {
             "latest": "0.2.0-ea.1",
-            "releasedAt": "2026-12-15T00:00:00Z",
+            "releasedAt": "2026-12-17T00:00:00Z",
             "cloudInstall": false,
             "earlyAccess": {
                 "version": "0.2.0-ea.1",
@@ -131,7 +131,7 @@
     },
     "overlays": {
         "respite-core-art-overlay": {
-            "latest": "1.1.1",
+            "latest": "1.2.0",
             "tier": "Free",
             "sublayer": "core-art",
             "moduleId": "ionrift-respite",
@@ -164,6 +164,20 @@
             "packLabel": "Frost & Stone pack",
             "patreonUrl": "https://www.patreon.com/collection/2079931",
             "description": "Mountain and arctic terrains, camp events, and disasters for Ionrift Respite",
+            "delivery": "manual",
+            "cloudInstall": false
+        },
+        "respite-gloom-spore-overlay": {
+            "latest": "1.0.0",
+            "tier": "Initiate",
+            "widensAt": null,
+            "sublayer": "gloom-spore",
+            "moduleId": "ionrift-respite",
+            "minModuleVersion": "4.5.3",
+            "packLabel": "Gloom & Spore",
+            "preview": false,
+            "patreonUrl": "https://www.patreon.com/collection/2079931",
+            "description": "Deep underground caverns and tunnels terrain, 8 camp events, and The Spore Tide disaster for Ionrift Respite",
             "delivery": "manual",
             "cloudInstall": false
         },
