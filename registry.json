@@ -1,6 +1,6 @@
 {
     "schemaVersion": 3,
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "notices": [],
     "packs": {
         "respite-art-core": {
@@ -116,6 +116,17 @@
             "tier": "Free",
             "releaseStatus": "ga",
             "description": "Supporter companion for Ionrift modules on Foundry VTT."
+        },
+        "ionrift-luminance": {
+            "latest": "0.2.0-ea.1",
+            "releasedAt": "2026-12-17T00:00:00Z",
+            "cloudInstall": false,
+            "earlyAccess": {
+                "version": "0.2.0-ea.1",
+                "tier": "Acolyte",
+                "patreonUrl": "https://www.patreon.com/c/Ionrift"
+            },
+            "description": "Quality of light for Foundry VTT. Intelligent light source management, fuel and burn tracking, umbral stealth, and tactile keyhole vision for the unlit."
         }
     },
     "overlays": {
