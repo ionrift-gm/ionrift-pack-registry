@@ -118,6 +118,7 @@
             "description": "Supporter companion for Ionrift modules on Foundry VTT."
         },
         "ionrift-luminance": {
+            "label": "Ionrift Luminance",
             "latest": "0.2.0-ea.1",
             "releasedAt": "2026-12-17T00:00:00Z",
             "cloudInstall": false,
