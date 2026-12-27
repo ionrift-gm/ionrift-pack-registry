@@ -157,7 +157,7 @@
             "cloudInstall": false
         },
         "respite-frost-stone-overlay": {
-            "latest": "1.1.0",
+            "latest": "1.1.1",
             "tier": "Free",
             "sublayer": "frost-stone",
             "moduleId": "ionrift-respite",
@@ -169,7 +169,7 @@
             "cloudInstall": false
         },
         "respite-gloom-spore-overlay": {
-            "latest": "1.0.0",
+            "latest": "1.0.1",
             "tier": "Initiate",
             "widensAt": null,
             "sublayer": "gloom-spore",
@@ -287,7 +287,7 @@
             "cloudInstall": false
         },
         "respite-bone-dust-overlay": {
-            "latest": "1.1.0",
+            "latest": "1.1.1",
             "tier": "Free",
             "sublayer": "bone-dust",
             "moduleId": "ionrift-respite",
