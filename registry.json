@@ -220,6 +220,19 @@
             "preparedMedia": true,
             "cloudInstall": false
         },
+        "resonance-expanded-overlay": {
+            "latest": "1.0.0",
+            "tier": "Free",
+            "sublayer": "expanded",
+            "moduleId": "ionrift-resonance",
+            "minModuleVersion": "2.7.7",
+            "packLabel": "Resonance Expanded",
+            "patreonUrl": "https://www.patreon.com/c/Ionrift",
+            "description": "Sound triggers for Cursewright, Quiz Night, Respite, Voice, and Waterline alongside boar, cattle, and big cat creature vocals for Ionrift Resonance",
+            "delivery": "manual",
+            "preparedMedia": true,
+            "cloudInstall": false
+        },
         "quartermaster-core-overlay": {
             "latest": "0.3.1",
             "tier": "Free",
