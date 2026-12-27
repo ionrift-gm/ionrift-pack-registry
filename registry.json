@@ -100,8 +100,8 @@
             "patreonUrl": "https://www.patreon.com/c/Ionrift"
         },
         "ionrift-bloodshed": {
-            "latest": "1.0.1",
-            "releasedAt": "2026-12-06T20:32:33Z",
+            "latest": "1.0.2",
+            "releasedAt": "2026-12-27T14:02:27Z",
             "cloudInstall": false,
             "tier": "Free",
             "releaseStatus": "ga",
@@ -119,11 +119,11 @@
         },
         "ionrift-luminance": {
             "label": "Ionrift Luminance",
-            "latest": "0.2.0-ea.1",
-            "releasedAt": "2026-12-17T00:00:00Z",
+            "latest": "0.2.0-ea.2",
+            "releasedAt": "2026-12-27T18:55:00Z",
             "cloudInstall": false,
             "earlyAccess": {
-                "version": "0.2.0-ea.1",
+                "version": "0.2.0-ea.2",
                 "tier": "Acolyte",
                 "patreonUrl": "https://www.patreon.com/c/Ionrift"
             },
@@ -209,7 +209,7 @@
             "patreonUrl": "https://www.patreon.com/collection/2079931"
         },
         "resonance-core-overlay": {
-            "latest": "1.2.1",
+            "latest": "1.3.0",
             "tier": "Free",
             "moduleId": "ionrift-resonance",
             "minModuleVersion": "2.7.7",
