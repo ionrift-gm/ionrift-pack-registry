@@ -1,6 +1,6 @@
 {
     "schemaVersion": 3,
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-29",
     "notices": [],
     "packs": {
         "respite-art-core": {
@@ -312,6 +312,19 @@
             "delivery": "manual",
             "cloudInstall": false,
             "patreonUrl": "https://www.patreon.com/collection/2221410?view=expanded"
+        },
+        "cursewright-core-art-overlay": {
+            "latest": "1.0.0",
+            "tier": "Free",
+            "sublayer": "core-art",
+            "moduleId": "ionrift-cursewright",
+            "minModuleVersion": "2.0.0",
+            "packLabel": "Core pack art",
+            "publicDownloadUrl": "https://api.ionrift.cloud/packs/public/cursewright-core-art-overlay/latest",
+            "description": "Optional revealed-state item icons for Cursewright Starter Armory and Grimoire cursed items",
+            "delivery": "manual",
+            "preparedMedia": true,
+            "cloudInstall": false
         }
     }
 }
