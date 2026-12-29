@@ -59,13 +59,12 @@
     },
     "modules": {
         "ionrift-cursewright": {
-            "distribution": "premium",
             "cloudInstall": false,
-            "latest": "1.3.1",
-            "tier": "Acolyte",
+            "latest": "2.0.0",
+            "tier": "Free",
             "releaseStatus": "ga",
-            "releasedAt": "2026-10-25T00:00:00Z",
-            "description": "The Ionrift curse engine.",
+            "releasedAt": "2026-12-29T17:25:00Z",
+            "description": "The Ionrift curse engine. Escalating curses, combat intervention, GM activation gates, custom curse authoring, and a core armory of cursed items.",
             "patreonUrl": "https://www.patreon.com/collection/2221410?view=expanded"
         },
         "ionrift-monstrous-feast": {
@@ -309,6 +308,21 @@
             "packLabel": "Core archetypes",
             "preview": true,
             "description": "Curse archetype plugins for Ionrift Cursewright: weight shift, parasitic drain, and more",
+            "delivery": "manual",
+            "cloudInstall": false,
+            "patreonUrl": "https://www.patreon.com/collection/2221410?view=expanded"
+        },
+        "ionrift-cursewright-grimoire": {
+            "latest": "1.0.0",
+            "tier": "Acolyte",
+            "widensAt": null,
+            "sublayer": "grimoire",
+            "contentType": "plugin",
+            "moduleId": "ionrift-cursewright",
+            "minModuleVersion": "2.0.0",
+            "packLabel": "Cursewright: Grimoire",
+            "preview": false,
+            "description": "Ten cursed items with GM Reference dossiers for Ionrift Cursewright on D&D 5e and Pathfinder 2e",
             "delivery": "manual",
             "cloudInstall": false,
             "patreonUrl": "https://www.patreon.com/collection/2221410?view=expanded"
