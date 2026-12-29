@@ -334,7 +334,7 @@
             "moduleId": "ionrift-cursewright",
             "minModuleVersion": "2.0.0",
             "packLabel": "Core pack art",
-            "publicDownloadUrl": "https://api.ionrift.cloud/packs/public/cursewright-core-art-overlay/latest",
+            "patreonUrl": "https://www.patreon.com/collection/2221410?view=expanded",
             "description": "Optional revealed-state item icons for Cursewright Starter Armory and Grimoire cursed items",
             "delivery": "manual",
             "preparedMedia": true,
